@@ -28,6 +28,5 @@ amazon_cart_robot_project/
 ├── Sample Results/ # Example reports
 └── Results #Ignored 
 
-📧 Contact
 Created by Nandana Gopan
-Feel free to connect: http://www.linkedin.com/in/nandana-%20gs674625157
+Linked in: http://www.linkedin.com/in/nandana-%20gs674625157
