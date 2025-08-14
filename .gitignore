@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE settings
+.idea/
+.vscode/
+
+# Robot Framework generated files
+Results/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

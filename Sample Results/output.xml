@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0.1 (Python 3.12.4 on win32)" generated="2025-08-14T13:05:36.938835" rpa="false" schemaversion="5">
+<suite id="s1" name="Amazon" source="C:\devolopment\robot-scripts\Amazon_Project\Tests\Amazon.robot">
+<kw name="Begin Web Test" owner="Common" type="SETUP">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-08-14T13:05:37.514042" level="INFO">${value} = Amazon</msg>
+<var>${value}</var>
+<arg>Amazon</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-08-14T13:05:37.514042" elapsed="0.000000"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-14T13:05:37.514042" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER_USED}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-14T13:05:37.514042" elapsed="4.311524"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-14T13:05:41.828416" level="INFO">Clicking button 'Continue shopping'.</msg>
+<arg>Continue shopping</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-14T13:05:41.826459" elapsed="1.847716"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${value}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-14T13:05:43.674807" elapsed="0.060643"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-14T13:05:43.735450" elapsed="0.050910"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:05:37.512952" elapsed="6.273408"/>
+</kw>
+<test id="s1-t1" name="Testcase to open and search for product in Amazon without login" line="10">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-14T13:05:43.787358" level="INFO">Testcase to search for a product</msg>
+<arg>Testcase to search for a product</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-14T13:05:43.787358" elapsed="0.000000"/>
+</kw>
+<kw name="Search for Product" owner="AmazonApp">
+<kw name="Search for Product" owner="Homepage">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-08-14T13:05:43.789350" level="INFO">${verifying_text} = Results</msg>
+<var>${verifying_text}</var>
+<arg>Results</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-08-14T13:05:43.788352" elapsed="0.000998"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-14T13:05:43.789350" level="INFO">Typing text 'PUMA EVERCAT CONTENDER BACKPACK' into text field 'id=twotabsearchtextbox'.</msg>
+<arg>${text_to_search}</arg>
+<arg>${PRODUCT}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-14T13:05:43.789350" elapsed="0.551068"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-14T13:05:44.340915" level="INFO">Clicking button 'Go'.</msg>
+<arg>Go</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-14T13:05:44.340915" elapsed="0.494658"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${verifying_text}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-14T13:05:44.836069" elapsed="2.427646"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:05:43.788352" elapsed="3.475363"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:05:43.788352" elapsed="3.475363"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-14T13:05:50.265322" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-14T13:05:47.264712" elapsed="3.000610"/>
+</kw>
+<tag>1001</tag>
+<status status="PASS" start="2025-08-14T13:05:43.786360" elapsed="6.478962"/>
+</test>
+<test id="s1-t2" name="Testcase to select product from the list" line="15">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-14T13:05:50.267316" level="INFO">Testcase to select product from the list of products</msg>
+<arg>Testcase to select product from the list of products</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-14T13:05:50.267316" elapsed="0.000000"/>
+</kw>
+<kw name="Select Product from the list" owner="AmazonApp">
+<kw name="Select Product from Page" owner="Product">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-08-14T13:05:50.268313" level="INFO">Clicking link 'xpath=/html/body/div[1]/div[1]/div[1]/div[1]/div/span[1]/div[1]/div[2]/div/div/span/div/div/div[3]/div[1]/a'.</msg>
+<arg>${link_to_select}</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-14T13:05:50.268313" elapsed="4.816775"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${PRODUCT}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-14T13:05:55.085532" elapsed="0.163512"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:05:50.268313" elapsed="4.981228"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:05:50.267316" elapsed="4.982225"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-14T13:05:58.252290" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-14T13:05:55.251383" elapsed="3.000907"/>
+</kw>
+<tag>1002</tag>
+<status status="PASS" start="2025-08-14T13:05:50.266320" elapsed="7.985970"/>
+</test>
+<test id="s1-t3" name="Testcase to add product to cart" line="20">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-14T13:05:58.254283" level="INFO">Testcase to add product to cart</msg>
+<arg>Testcase to add product to cart</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-14T13:05:58.254283" elapsed="0.000000"/>
+</kw>
+<kw name="Add Product to cart" owner="AmazonApp">
+<kw name="Add Product to cart" owner="cart">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-08-14T13:05:58.257276" level="INFO">${text_to_verify} = Added to cart</msg>
+<var>${text_to_verify}</var>
+<arg>Added to cart</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-08-14T13:05:58.257276" elapsed="0.000000"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>width=1935</arg>
+<arg>height=1090</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2025-08-14T13:05:58.257276" elapsed="0.496491"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-14T13:05:58.754266" level="INFO">Clicking button 'id=add-to-cart-button'.</msg>
+<arg>${cart_button_id}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-14T13:05:58.754266" elapsed="1.666070"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${text_to_verify}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-08-14T13:06:00.420336" elapsed="0.035312"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:05:58.256275" elapsed="2.200376"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:05:58.255432" elapsed="2.201219"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-14T13:06:03.457960" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-14T13:06:00.456651" elapsed="3.001309"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-08-14T13:06:03.457960" elapsed="6.562733"/>
+</kw>
+<tag>1003</tag>
+<status status="PASS" start="2025-08-14T13:05:58.253286" elapsed="11.768404"/>
+</test>
+<kw name="End Web Test" owner="Common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-08-14T13:06:10.025761" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:06:10.024679" elapsed="0.001082"/>
+</kw>
+<status status="PASS" start="2025-08-14T13:05:36.941615" elapsed="33.084146"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">1001</stat>
+<stat pass="1" fail="0" skip="0">1002</stat>
+<stat pass="1" fail="0" skip="0">1003</stat>
+</tag>
+<suite>
+<stat pass="3" fail="0" skip="0" id="s1" name="Amazon">Amazon</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
